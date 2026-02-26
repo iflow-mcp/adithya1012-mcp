@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "nasa-mcp-server"
+name = "iflow-mcp_adithya1012-nasa-mcp-server"
 version = "0.1.18"
 description = "MCP server for NASA Mars Rover images"
 authors = [{name = "Adithya", email = "adithyasn7@gmail.com"}]
